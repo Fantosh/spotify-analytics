@@ -1,0 +1,64 @@
+.charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+@media (max-width: 800px) { .charts { grid-template-columns: 1fr; } }
+
+.chartCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.genres { display: flex; flex-direction: column; gap: 10px; }
+.genreRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.genreRank {
+  font-size: 11px;
+  color: var(--text-muted);
+  width: 16px;
+  text-align: right;
+  flex-shrink: 0;
+}
+.genreName {
+  font-size: 13px;
+  color: var(--text-dim);
+  width: 110px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: capitalize;
+}
+.genreBar { flex: 1; }
+.genrePct {
+  font-size: 12px;
+  color: var(--text-muted);
+  width: 36px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.trackList { display: flex; flex-direction: column; gap: 2px; }
+.trackRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition);
+}
+.trackRow:hover { background: var(--surface); }
+
+.trackRank { font-size: 12px; color: var(--text-muted); width: 18px; text-align: right; flex-shrink: 0; }
+.trackImg { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; flex-shrink: 0; }
+.trackInfo { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.trackName { font-size: 14px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trackArtist { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trackPop { flex-shrink: 0; }

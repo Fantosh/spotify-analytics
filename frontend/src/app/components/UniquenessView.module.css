@@ -1,0 +1,109 @@
+.top {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 32px;
+  margin-bottom: 28px;
+  align-items: start;
+}
+@media (max-width: 700px) { .top { grid-template-columns: 1fr; } }
+
+.ringWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  min-width: 200px;
+}
+.ring {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+}
+.ringInner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.ringScore {
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.ringLabel { font-size: 13px; color: var(--text-muted); }
+.ringMeta { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.percentileTxt { font-size: 13px; color: var(--text-dim); text-align: center; }
+.percentileTxt strong { color: var(--text); }
+
+.radar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.dims {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.dimRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.dimName {
+  font-size: 13px;
+  color: var(--text-dim);
+  width: 90px;
+  flex-shrink: 0;
+}
+.dimBar {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  background: var(--surface3);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.dimFill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+.dimScore {
+  font-size: 13px;
+  font-weight: 600;
+  width: 28px;
+  text-align: right;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.note {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+.note p { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+
+.dimGlobal {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 12px;
+  background: var(--text-muted);
+  border-radius: 1px;
+  transform: translateX(-50%);
+}
